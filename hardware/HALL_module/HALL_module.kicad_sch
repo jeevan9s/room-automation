@@ -5887,7 +5887,7 @@
 		(uuid "6de1838c-05e4-4fbe-afa0-e5b1c7a0c3d1")
 	)
 	(junction
-		(at 36.83 43.18)
+		(at 54.61 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "839e000f-0ed6-4ddc-b679-48d3f817a6b5")
@@ -8316,7 +8316,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 259.3848 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8395,7 +8395,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 271.78 95.758 90)
 			(hide yes)
 			(show_name no)
@@ -8474,7 +8474,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 80.9752 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -8555,7 +8555,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 150.1648 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -8715,7 +8715,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
 			(at 203.2 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -8793,7 +8793,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 67.6148 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -8872,7 +8872,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 172.72 201.168 90)
 			(hide yes)
 			(show_name no)
@@ -9275,7 +9275,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 271.78 98.298 90)
 			(hide yes)
 			(show_name no)
@@ -9357,7 +9357,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 203.2 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -9436,7 +9436,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 176.53 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -9515,7 +9515,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
 			(at 176.53 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -9594,7 +9594,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 272.288 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -9675,7 +9675,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 101.9048 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9756,7 +9756,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 110.7948 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -10202,7 +10202,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
 			(at 204.47 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10576,7 +10576,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
 			(at 140.6652 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10599,6 +10599,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 139.7 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "10-EEE-FTH101XALCT-ND"
 			(at 139.7 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10812,7 +10823,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 162.56 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -11223,7 +11234,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 33.3248 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11304,7 +11315,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 35.2552 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11552,7 +11563,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 298.45 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -12304,7 +12315,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 118.4148 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -12860,7 +12871,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 73.152 29.21 90)
 			(hide yes)
 			(show_name no)
@@ -13020,7 +13031,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 217.4748 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13099,7 +13110,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 60.96 235.458 90)
 			(hide yes)
 			(show_name no)
@@ -13180,7 +13191,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 282.2448 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -13259,7 +13270,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 83.82 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -13351,7 +13362,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 33.3248 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13432,7 +13443,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 42.2148 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13684,7 +13695,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
 			(at 196.85 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -13762,7 +13773,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 76.5048 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13841,7 +13852,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 199.39 183.388 90)
 			(hide yes)
 			(show_name no)
@@ -13923,7 +13934,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_DPDT_Finder_30.22"
+		(property "Footprint" "Inductor_SMD:L_1210_3225Metric_Pad1.42x2.65mm_HandSolder"
 			(at 49.53 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -13946,6 +13957,17 @@
 			)
 		)
 		(property "Description" "Inductor"
+			(at 49.53 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" "490-5335-1-ND"
 			(at 49.53 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14005,7 +14027,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
 			(at 204.47 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -14081,7 +14103,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 306.07 165.608 90)
 			(hide yes)
 			(show_name no)
@@ -14162,7 +14184,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 33.3248 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -14442,7 +14464,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_LCC:PLCC-84_29.3x29.3mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 147.32 37.338 90)
 			(hide yes)
 			(show_name no)
@@ -14837,7 +14859,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 303.8348 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -14917,7 +14939,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 191.77 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -15007,7 +15029,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 49.53 84.1248 0)
 			(hide yes)
 			(show_name no)
@@ -15321,7 +15343,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 60.96 232.918 90)
 			(hide yes)
 			(show_name no)
@@ -15815,7 +15837,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 165.1 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -16177,7 +16199,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 90.4748 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -16256,7 +16278,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 170.18 183.388 90)
 			(hide yes)
 			(show_name no)
@@ -16337,7 +16359,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 87.9348 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -16419,7 +16441,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 204.47 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -16652,7 +16674,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 209.8548 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -16734,7 +16756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 101.092 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -16813,7 +16835,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 176.53 222.758 90)
 			(hide yes)
 			(show_name no)
@@ -16970,7 +16992,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 166.37 222.758 90)
 			(hide yes)
 			(show_name no)
@@ -17020,7 +17042,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 36.83 43.18 0)
+		(at 54.61 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17031,7 +17053,7 @@
 		(fields_autoplaced yes)
 		(uuid "fee59f10-b9be-4b5c-9935-86b4b7bf0a74")
 		(property "Reference" "#PWR03"
-			(at 36.83 49.53 0)
+			(at 54.61 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17042,7 +17064,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 36.83 48.26 0)
+			(at 54.61 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17052,7 +17074,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 36.83 43.18 0)
+			(at 54.61 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17063,7 +17085,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 43.18 0)
+			(at 54.61 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17074,7 +17096,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 36.83 43.18 0)
+			(at 54.61 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
