@@ -10294,7 +10294,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.3"
 			(at 140.6652 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10327,7 +10327,7 @@
 				)
 			)
 		)
-		(property "Digikey" "10-EEE-FTH101XALCT-ND"
+		(property "Digikey" "732-6410-1-ND"
 			(at 139.7 39.37 0)
 			(hide yes)
 			(show_name no)
