@@ -3579,24 +3579,17 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:AMS1117"
+		(symbol "Regulator_Linear:AP2112K-3.3"
+			(pin_names
+				(offset 0.254)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -3.81 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "AMS1117"
-				(at 0 3.175 0)
+				(at -5.08 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3606,8 +3599,19 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-				(at 0 5.08 0)
+			(property "Value" "AP2112K-3.3"
+				(at 0 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 8.255 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3617,8 +3621,8 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
-				(at 2.54 -6.35 0)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3628,7 +3632,7 @@
 					)
 				)
 			)
-			(property "Description" "1A Low Dropout regulator, positive, adjustable output, SOT-223"
+			(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3639,7 +3643,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "linear regulator ldo adjustable positive"
+			(property "ki_keywords" "linear regulator ldo fixed positive"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3650,7 +3654,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?223*TabPin2*"
+			(property "ki_fp_filters" "SOT?23?5*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3661,10 +3665,10 @@
 					)
 				)
 			)
-			(symbol "AMS1117_0_1"
+			(symbol "AP2112K-3.3_0_1"
 				(rectangle
-					(start -5.08 -5.08)
-					(end 5.08 1.905)
+					(start -5.08 4.445)
+					(end 5.08 -5.08)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -3674,11 +3678,11 @@
 					)
 				)
 			)
-			(symbol "AMS1117_1_1"
-				(pin input line
-					(at 0 -7.62 90)
+			(symbol "AP2112K-3.3_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
 					(length 2.54)
-					(name "ADJ"
+					(name "VIN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3693,10 +3697,10 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 7.62 0 180)
+				(pin power_in line
+					(at 0 -7.62 90)
 					(length 2.54)
-					(name "VO"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3711,10 +3715,10 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin input line
 					(at -7.62 0 0)
 					(length 2.54)
-					(name "VI"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3722,6 +3726,43 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5805,12 +5846,6 @@
 		(uuid "172fcbf9-018b-4f21-bd3d-4fc75da61aee")
 	)
 	(junction
-		(at 203.2 204.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "18312804-b214-432e-bb9a-55ac145c260d")
-	)
-	(junction
 		(at 251.46 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5821,12 +5856,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2598567f-f1ea-47f9-9530-d56afc82aaac")
-	)
-	(junction
-		(at 170.18 220.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "29f2a568-c092-48b4-93bc-88b877087b15")
 	)
 	(junction
 		(at 76.2 130.81)
@@ -5907,12 +5936,6 @@
 		(uuid "6eebc268-be39-490d-8262-5d0c327ba4b2")
 	)
 	(junction
-		(at 201.93 189.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "74e05b63-ad78-4a98-971b-9d425c7a8147")
-	)
-	(junction
 		(at 201.93 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5959,12 +5982,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8fc90e56-a0fc-49ba-9979-3f10878b1099")
-	)
-	(junction
-		(at 175.26 207.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "935c0c18-78ee-4b47-9279-b76cfe729c42")
 	)
 	(junction
 		(at 55.88 256.54)
@@ -6051,6 +6068,12 @@
 		(uuid "c8e205d7-c3c6-49db-ad4f-4881fd4daf46")
 	)
 	(junction
+		(at 44.45 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc5d39c5-1287-4179-bb5a-e14f017af5b7")
+	)
+	(junction
 		(at 67.31 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6120,13 +6143,13 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 220.98) (xy 170.18 226.06)
+			(xy 44.45 128.27) (xy 44.45 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0227ac90-7cb8-4a02-8993-a8eb5a901e56")
+		(uuid "056d870c-71f8-4c4f-a783-6fd5a813404f")
 	)
 	(wire
 		(pts
@@ -6230,7 +6253,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 220.98) (xy 171.45 220.98)
+			(xy 168.91 220.98) (xy 171.45 220.98)
 		)
 		(stroke
 			(width 0)
@@ -6277,26 +6300,6 @@
 			(type default)
 		)
 		(uuid "21fc3e18-28bd-4a38-8d1e-2d739ef57961")
-	)
-	(wire
-		(pts
-			(xy 203.2 201.93) (xy 203.2 204.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26374e60-a335-4487-bae4-281aaf0ab6e2")
-	)
-	(wire
-		(pts
-			(xy 201.93 189.23) (xy 201.93 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a173777-e364-4310-807f-69ec7b8832bd")
 	)
 	(wire
 		(pts
@@ -6377,6 +6380,16 @@
 			(type default)
 		)
 		(uuid "3708337c-820e-4e79-b34a-35aefd77acab")
+	)
+	(wire
+		(pts
+			(xy 48.26 128.27) (xy 44.45 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3776c223-dc1e-4258-a3c6-9da30e00c609")
 	)
 	(wire
 		(pts
@@ -6480,7 +6493,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 181.61) (xy 201.93 189.23)
+			(xy 201.93 181.61) (xy 201.93 190.5)
 		)
 		(stroke
 			(width 0)
@@ -6690,16 +6703,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 207.01) (xy 175.26 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ef85f27-3c99-408e-9f7b-d83bea979356")
-	)
-	(wire
-		(pts
 			(xy 73.66 35.56) (xy 73.66 33.02)
 		)
 		(stroke
@@ -6870,16 +6873,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 104.14) (xy 203.2 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f7db5e8-d1b9-4911-a6c5-7ba97b11754d")
-	)
-	(wire
-		(pts
 			(xy 48.26 100.33) (xy 55.88 100.33)
 		)
 		(stroke
@@ -7020,7 +7013,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 208.28) (xy 175.26 207.01)
+			(xy 175.26 201.93) (xy 175.26 208.28)
 		)
 		(stroke
 			(width 0)
@@ -7037,16 +7030,6 @@
 			(type default)
 		)
 		(uuid "b341dd84-f5e8-448b-9526-0f13c434fb04")
-	)
-	(wire
-		(pts
-			(xy 203.2 204.47) (xy 203.2 207.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3f78d95-cca5-4727-b61c-2de37308728c")
 	)
 	(wire
 		(pts
@@ -7090,7 +7073,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 130.81) (xy 48.26 130.81)
+			(xy 41.91 130.81) (xy 44.45 130.81)
 		)
 		(stroke
 			(width 0)
@@ -7170,16 +7153,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 102.87) (xy 194.31 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d497b601-340b-49e4-9215-85eb714cc61e")
-	)
-	(wire
-		(pts
 			(xy 86.36 22.86) (xy 107.95 22.86)
 		)
 		(stroke
@@ -7187,16 +7160,6 @@
 			(type default)
 		)
 		(uuid "d62c6e41-f214-40ce-ba8c-71cf23e8b063")
-	)
-	(wire
-		(pts
-			(xy 168.91 220.98) (xy 170.18 220.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8800a76-893b-4941-813b-7acd5c7f61a3")
 	)
 	(wire
 		(pts
@@ -7220,6 +7183,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 128.27) (xy 63.5 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de9bdc09-b5e5-4be9-b766-5b6640712c9b")
+	)
+	(wire
+		(pts
 			(xy 40.64 85.09) (xy 40.64 87.63)
 		)
 		(stroke
@@ -7227,6 +7200,16 @@
 			(type default)
 		)
 		(uuid "dff1c486-1a8d-48ca-b1eb-5f8da7a89e2d")
+	)
+	(wire
+		(pts
+			(xy 44.45 130.81) (xy 48.26 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e19d9119-48e1-4929-8812-7c85fe43edc9")
 	)
 	(wire
 		(pts
@@ -7337,16 +7320,6 @@
 			(type default)
 		)
 		(uuid "f9a8da78-afbd-4638-bc1a-c00e2a9af7c1")
-	)
-	(wire
-		(pts
-			(xy 194.31 100.33) (xy 195.58 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff61c7bb-f6c6-45c7-bc09-56c38453c9cc")
 	)
 	(global_label "USB_H"
 		(shape input)
@@ -7625,30 +7598,6 @@
 		(uuid "5373fdcc-78df-4f7c-b8dd-aeecb4bfa962")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 64.9733 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VBATT_SENSE"
-		(shape input)
-		(at 170.18 226.06 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5ef79e6a-189e-4896-b9d2-64240d1528ee")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 185.5627 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8616,85 +8565,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 203.2 207.01 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "13e46c15-7ea3-4a04-b169-5ec3b99dc9ec")
-		(property "Reference" "TP6"
-			(at 208.28 205.7399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND_TP_HOLE"
-			(at 208.28 208.2799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
-			(at 203.2 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 203.2 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bed016fc-a939-4b75-987b-f6996e3b4b07")
-		)
-		(instances
-			(project "ALS_module"
-				(path "/5a243771-cdcc-42a9-8e79-c1eeb2c59fef"
-					(reference "TP6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 266.7 95.25 90)
 		(unit 1)
@@ -9081,85 +8951,6 @@
 			(project "ALS_module"
 				(path "/5a243771-cdcc-42a9-8e79-c1eeb2c59fef"
 					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 201.93 189.23 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1fdbb4bd-8dd0-42c6-ada5-0a19b884cec6")
-		(property "Reference" "TP2"
-			(at 207.01 187.9599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VB_TP_HOLE"
-			(at 207.01 190.4999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
-			(at 201.93 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 201.93 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2f1f2899-5766-4ac1-92b8-9fadfba7b862")
-		)
-		(instances
-			(project "ALS_module"
-				(path "/5a243771-cdcc-42a9-8e79-c1eeb2c59fef"
-					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -10173,85 +9964,6 @@
 			(project "ALS_module"
 				(path "/5a243771-cdcc-42a9-8e79-c1eeb2c59fef"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 203.2 104.14 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3ab7b7a1-e516-451e-805f-f87c09b7e74a")
-		(property "Reference" "TP8"
-			(at 208.28 102.8699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RX_PAD"
-			(at 208.28 105.4099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 203.2 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 203.2 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "74b677ba-5554-417d-9367-d1beb2294694")
-		)
-		(instances
-			(project "ALS_module"
-				(path "/5a243771-cdcc-42a9-8e79-c1eeb2c59fef"
-					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -12018,7 +11730,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 109.5248 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -13576,7 +13288,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 203.2 201.93 270)
+		(at 203.2 204.47 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13587,17 +13299,6 @@
 		(fields_autoplaced yes)
 		(uuid "890f79d4-9266-4b76-af8a-8ec5e331b19f")
 		(property "Reference" "TP5"
-			(at 208.28 200.6599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND_TP_PAD"
 			(at 208.28 203.1999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13608,8 +13309,19 @@
 				(justify left)
 			)
 		)
+		(property "Value" "GND_TP_PAD"
+			(at 208.28 205.7399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 203.2 207.01 0)
+			(at 203.2 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13620,7 +13332,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 207.01 0)
+			(at 203.2 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13631,7 +13343,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 203.2 201.93 0)
+			(at 203.2 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15066,84 +14778,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 195.58 100.33 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bef2ef13-3e19-4a75-8b40-09c77edf1abb")
-		(property "Reference" "TP7"
-			(at 200.66 99.0599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TX_PAD"
-			(at 200.66 101.346 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 195.58 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 195.58 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eaaefc60-3dd2-4ec5-b768-67e2a8233a8a")
-		)
-		(instances
-			(project "ALS_module"
-				(path "/5a243771-cdcc-42a9-8e79-c1eeb2c59fef"
-					(reference "TP7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 85.09 166.37 90)
 		(unit 1)
@@ -15498,6 +15132,95 @@
 			(project "ALS_module"
 				(path "/5a243771-cdcc-42a9-8e79-c1eeb2c59fef"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Linear:AP2112K-3.3")
+		(at 55.88 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc2f0c40-e263-4862-ab4b-42ee45c0b50c")
+		(property "Reference" "U4"
+			(at 55.88 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AP2112K-3.3"
+			(at 55.88 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 55.88 122.555 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+			(at 55.88 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+			(at 55.88 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "630a130d-38a8-4cfe-9963-15e69f8b01fe")
+		)
+		(pin "1"
+			(uuid "e8c169c1-95aa-4647-b8b8-6497fbf458b7")
+		)
+		(pin "4"
+			(uuid "80ce88c8-0490-41dd-a82d-5dbfb1e59773")
+		)
+		(pin "5"
+			(uuid "49423d58-9937-4e26-a474-a295c393263b")
+		)
+		(pin "3"
+			(uuid "12bbcb4d-f133-4577-bd78-700a08a08d52")
+		)
+		(instances
+			(project "ALS_module"
+				(path "/5a243771-cdcc-42a9-8e79-c1eeb2c59fef"
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -16027,89 +15750,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:AMS1117")
-		(at 55.88 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e69ec0cb-03f2-4c06-99cb-c642b8d1dbed")
-		(property "Reference" "U4"
-			(at 55.88 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AMS1117"
-			(at 55.88 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 55.88 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
-			(at 58.42 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1A Low Dropout regulator, positive, adjustable output, SOT-223"
-			(at 55.88 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e58ad14e-5dfe-41df-99de-7a16a3ba3ebc")
-		)
-		(pin "1"
-			(uuid "caeadf49-74a6-4f47-a9cb-4eb9cb7fa5c7")
-		)
-		(pin "3"
-			(uuid "0eefd4d7-dbc8-4e0d-9b82-deb908fb90a6")
-		)
-		(instances
-			(project "ALS_module"
-				(path "/5a243771-cdcc-42a9-8e79-c1eeb2c59fef"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 262.89 172.72 0)
 		(unit 1)
@@ -16511,85 +16151,6 @@
 			(project "ALS_module"
 				(path "/5a243771-cdcc-42a9-8e79-c1eeb2c59fef"
 					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 175.26 207.01 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f88f9f68-f838-4daa-a5c3-91098e9b4220")
-		(property "Reference" "TP4"
-			(at 180.34 205.7399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "3V3_TP_HOLE"
-			(at 180.34 208.2799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
-			(at 175.26 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 175.26 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cf220aaa-bd05-4de5-b9f5-dd2595873282")
-		)
-		(instances
-			(project "ALS_module"
-				(path "/5a243771-cdcc-42a9-8e79-c1eeb2c59fef"
-					(reference "TP4")
 					(unit 1)
 				)
 			)
