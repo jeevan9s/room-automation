@@ -256,7 +256,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "TOF_MODULE.kicad_pro",
+    "filename": "TOF_module.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -429,7 +429,7 @@
         "uuid": "c4c6b726-fe46-4ea8-8b2b-73340c65955e"
       }
     ],
-    "used_designators": "R1,J1-4,U1-2,C1-4,D1,#PWR1-6",
+    "used_designators": "R1-3,J1-4,U1-3,C1-4,D1,#PWR1-7,TP1-2,JP1-2",
     "variants": []
   },
   "sheets": [

@@ -9,6 +9,129 @@
 		(company "Jeevan Sanchez")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x01"
 			(pin_names
 				(offset 1.016)
@@ -833,6 +956,184 @@
 					(at 0 -3.81 90)
 					(length 1.27)
 					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1968,6 +2269,12 @@
 		(uuid "0fef6176-4b49-44d3-afb6-b185d22958d8")
 	)
 	(junction
+		(at 69.85 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ba82438-06b0-4362-8ef9-a20a2abdd8e2")
+	)
+	(junction
 		(at 58.42 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1992,6 +2299,12 @@
 		(uuid "4a46eee8-3983-42a3-87e5-8a9ea0f40daa")
 	)
 	(junction
+		(at 77.47 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5cd30d7c-82be-4e26-8eb1-44035c6e6052")
+	)
+	(junction
 		(at 113.03 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2008,6 +2321,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7cc6e64f-f648-44ca-861f-cb6c32416d95")
+	)
+	(junction
+		(at 66.04 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8112daad-297b-49f9-ba26-1beb32744383")
 	)
 	(junction
 		(at 69.85 63.5)
@@ -2141,7 +2460,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 54.61) (xy 77.47 73.66)
+			(xy 77.47 54.61) (xy 77.47 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2281,6 +2600,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 81.28) (xy 69.85 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7066ec1-81aa-44ef-aac1-5f607aaabc3f")
+	)
+	(wire
+		(pts
 			(xy 77.47 73.66) (xy 62.23 73.66)
 		)
 		(stroke
@@ -2288,6 +2617,16 @@
 			(type default)
 		)
 		(uuid "adb63b60-8e5a-4603-8c96-834727bb9f76")
+	)
+	(wire
+		(pts
+			(xy 52.07 104.14) (xy 58.42 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c20d75d4-94c6-48b7-8d8b-4812c5f088d2")
 	)
 	(wire
 		(pts
@@ -2331,6 +2670,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 69.85) (xy 77.47 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d89fa7aa-ea25-4ac6-a994-0f7ca2b89d92")
+	)
+	(wire
+		(pts
 			(xy 124.46 72.39) (xy 113.03 72.39)
 		)
 		(stroke
@@ -2338,6 +2687,26 @@
 			(type default)
 		)
 		(uuid "e3ab53e2-f4ce-4f10-9f77-7cde5dc115bb")
+	)
+	(wire
+		(pts
+			(xy 52.07 115.57) (xy 58.42 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5211871-05c0-49b4-8ab2-7dc6fb738b71")
+	)
+	(wire
+		(pts
+			(xy 66.04 104.14) (xy 66.04 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8ec795d-eedf-4808-af20-0755a4f26cdb")
 	)
 	(wire
 		(pts
@@ -2465,6 +2834,30 @@
 			)
 		)
 	)
+	(global_label "SDA"
+		(shape input)
+		(at 41.91 115.57 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "385f7365-05d3-4ccd-a978-72ff5dff5971")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.3567 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "XSHUT"
 		(shape input)
 		(at 49.53 52.07 180)
@@ -2502,6 +2895,30 @@
 		(uuid "444d0958-0ed8-4351-b7a5-701815d2f7c9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 158.75 63.7033 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 41.91 104.14 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4688a592-72b9-4de1-aafd-d7b89fff7ed6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.4172 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2635,7 +3052,7 @@
 			(uuid "c05bab78-bfe4-4c24-b878-560a235c3d59")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "R1")
 					(unit 1)
@@ -2717,7 +3134,7 @@
 			(uuid "5b509d14-c964-4846-bc62-82d7a779ad8e")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "C2")
 					(unit 1)
@@ -2796,9 +3213,89 @@
 			(uuid "c845b9f4-7892-46e5-be60-6aa7d59eb183")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 46.99 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e5aa39c-f435-41a8-ad2a-65e3ca684c26")
+		(property "Reference" "JP1"
+			(at 46.99 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SCL_PULLUP_JUMP"
+			(at 46.99 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:QSOP-24_3.9x8.7mm_P0.635mm"
+			(at 46.99 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 46.99 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b52f80a5-cbc9-44ac-8a29-2593c8a8ff22")
+		)
+		(pin "1"
+			(uuid "acb619e9-3521-4ed0-b51a-7f0fa756d4aa")
+		)
+		(instances
+			(project "TOF_module"
+				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -2874,7 +3371,7 @@
 			(uuid "0a967064-61ce-4042-87d1-81c63d832576")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "#PWR02")
 					(unit 1)
@@ -2965,9 +3462,88 @@
 			(uuid "7a8a5706-b6c9-46ac-9b04-972ed6887d29")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 77.47 69.85 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3203c73b-fba5-4560-b1db-ac50e8b8b052")
+		(property "Reference" "TP1"
+			(at 82.55 68.5799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VIN_TP"
+			(at 82.55 71.1199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 77.47 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 77.47 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d310b9d-2009-4423-9f95-b4ebfc520f68")
+		)
+		(instances
+			(project "TOF_module"
+				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -3044,9 +3620,89 @@
 			(uuid "1eebb95c-dc29-4eb2-9cb8-871bee41c51a")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 62.23 115.57 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4529415c-5236-4dbb-90c1-cb5b0c929a6c")
+		(property "Reference" "R3"
+			(at 62.23 109.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 62.23 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 117.348 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 62.23 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "43e65424-b220-4361-93be-cbd92d19614a")
+		)
+		(pin "1"
+			(uuid "441ffce7-b9e5-4296-9f88-d38716f430b4")
+		)
+		(instances
+			(project "TOF_module"
+				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -3155,7 +3811,7 @@
 			(uuid "4aa6d610-f7ab-4897-89ee-ea7b75c4d238")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "U1")
 					(unit 1)
@@ -3234,7 +3890,7 @@
 			(uuid "5983aabd-3796-4084-a696-f16b0ec683c8")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "C3")
 					(unit 1)
@@ -3311,9 +3967,86 @@
 			(uuid "1a8b3f75-c097-4da3-944b-c36ae6ac0e20")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 66.04 110.49 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7c245b42-3bc8-4a09-b016-de18e9b307ec")
+		(property "Reference" "#PWR07"
+			(at 62.23 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 71.882 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 66.04 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "175a1c96-663b-4952-8fdb-13084c3d95c2")
+		)
+		(instances
+			(project "TOF_module"
+				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -3393,9 +4126,87 @@
 			(uuid "79aa00d9-b1a6-44ef-963d-c718fddea6c9")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 64.77 81.28 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8cc7ab45-5c1c-4164-bb48-e248417f7f3a")
+		(property "Reference" "TP2"
+			(at 57.15 82.042 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "VIN_TP"
+			(at 57.15 84.582 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 59.69 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 64.77 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c72dcbc9-cdb5-4864-b71f-4257cec3a3bd")
+		)
+		(instances
+			(project "TOF_module"
+				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -3483,7 +4294,7 @@
 			(uuid "bfc13ac1-dc0c-4dd8-a98c-b3aface6ef29")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "ON_LED")
 					(unit 1)
@@ -3565,7 +4376,7 @@
 			(uuid "336f597c-4c42-46d9-9677-402a24c5efc5")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "C4")
 					(unit 1)
@@ -3643,7 +4454,7 @@
 			(uuid "0b5172ac-62d5-4268-98fb-5865e37b91e1")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "#PWR06")
 					(unit 1)
@@ -3729,7 +4540,7 @@
 			(uuid "c708f6b3-4533-4426-95a9-ac2932b053e7")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "J2")
 					(unit 1)
@@ -3807,7 +4618,7 @@
 			(uuid "61c7cdd6-427a-49f2-b076-b9bc5d861cc9")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "J3")
 					(unit 1)
@@ -3885,7 +4696,7 @@
 			(uuid "4b4523fe-d285-48fb-8963-a0838707a9ed")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "#PWR01")
 					(unit 1)
@@ -3971,9 +4782,169 @@
 			(uuid "d4d5beca-e838-451e-8e99-2ea7eac32287")
 		)
 		(instances
-			(project "TOF_MODULE"
+			(project "TOF_module"
 				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 46.99 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ea75cb1e-719d-4f10-b158-80c02a17e13a")
+		(property "Reference" "JP2"
+			(at 46.99 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SDA_PULLUP_JUMP"
+			(at 46.99 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:QSOP-24_3.9x8.7mm_P0.635mm"
+			(at 46.99 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 46.99 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "821e3b43-3554-4595-b237-82b7ede5fc35")
+		)
+		(pin "1"
+			(uuid "645d0976-f1c7-44fe-b20c-9d49cc11babc")
+		)
+		(instances
+			(project "TOF_module"
+				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 62.23 104.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eda7fc1a-5f82-42f6-90d8-4ea6671a26d5")
+		(property "Reference" "R2"
+			(at 62.23 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 62.23 100.33 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 105.918 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 62.23 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "401809e5-bdbe-41f4-8fb8-796cae3108d1")
+		)
+		(pin "1"
+			(uuid "e65be244-40cf-46bf-ba81-2546e8861068")
+		)
+		(instances
+			(project "TOF_module"
+				(path "/c4c6b726-fe46-4ea8-8b2b-73340c65955e"
+					(reference "R2")
 					(unit 1)
 				)
 			)
