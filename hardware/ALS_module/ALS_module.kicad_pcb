@@ -5580,7 +5580,7 @@
 			(unit
 				(name "A")
 				(pins "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7" "A6" "B6" "A8" "B8" "A1"
-					"A12" "B1" "B12" "S1"
+					"A12" "B1" "B12" "SH"
 				)
 			)
 		)
@@ -5908,6 +5908,9 @@
 			(property pad_prop_mechanical)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "f85a9777-564a-462d-95d6-0363f4633a33")
 		)
 		(pad "SH" thru_hole oval
@@ -5917,6 +5920,9 @@
 			(property pad_prop_mechanical)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "5cf8e5aa-bc78-4275-952f-4363cabe3afb")
 		)
 		(pad "SH" thru_hole oval
@@ -5926,6 +5932,9 @@
 			(property pad_prop_mechanical)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "6e9b925a-aa48-45b5-b115-6f5a8e7284be")
 		)
 		(pad "SH" thru_hole oval
@@ -5935,6 +5944,9 @@
 			(property pad_prop_mechanical)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "69327ea0-7a34-4361-92c0-673eb8376586")
 		)
 		(embedded_fonts no)
