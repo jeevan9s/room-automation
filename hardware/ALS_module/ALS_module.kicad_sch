@@ -15663,7 +15663,7 @@
 		(dnp no)
 		(uuid "e14050c2-166b-47bd-8b29-eb0c0e669a6c")
 		(property "Reference" "U5"
-			(at 44.958 23.876 0)
+			(at 92.202 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15673,7 +15673,7 @@
 			)
 		)
 		(property "Value" "MCP73831-2-OT"
-			(at 44.958 21.336 0)
+			(at 92.202 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
